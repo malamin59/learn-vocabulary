@@ -193,6 +193,18 @@ document.getElementById("LoginBtn").addEventListener("click", function () {
 
 });
 
+
+
+
+document.getElementById("footer_btn").addEventListener("click", function () {
+
+  document.getElementById("accordion_area").scrollIntoView({behavior: "smooth"})
+})
+document.getElementById("learn_id").addEventListener("click", function () {
+
+  document.getElementById("Vocabularies_id").scrollIntoView({behavior: "smooth"})
+})
+
 // selectionFaq()
 
 // loadvocabularies()
