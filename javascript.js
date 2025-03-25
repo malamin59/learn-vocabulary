@@ -1,52 +1,15 @@
-/**
- * 
-{word: 'Grateful', meaning: 'কৃতজ্ঞ', pronunciation: 'গ্রেটফুল', level: 3, sentence: 'I am grateful for your help.', …}
-id
-: 
-7
-level
-: 
-3
-meaning
-: 
-"কৃতজ্ঞ"
-partsOfSpeech
-: 
-"adjective"
-points
-: 
-3
-pronunciation
-: 
-"গ্রেটফুল"
-sentence
-: 
-"I am grateful for your help."
-synonyms
-: 
-Array(3)
-0
-: 
-"thankful"
-1
-: 
-"appreciative"
-2
-: 
-"obliged"
-length
-: 
-3
- */
 
 
-
+const showLoader=()=> {
+document.getElementById("loading_section").classList.remove("hidden");
+document.getElementById("Vocabularies_id").classList.add("hidden");
+}
 
 console.log("never giv up");
 
 const loadVidevariablesDetails= (variablId) => {
-
   console.log(variablId);
+
   const url = `https://openapi.programming-hero.com/api/word/${variablId }`
   fetch(url)
   .then((res)=> res.json())
@@ -79,15 +42,17 @@ function lesson_section() {
 }
 
 function vocabularies() {
-    fetch("https://openapi.programming-hero.com/api/levels/all")
-    .then((res)=> res.json())
+  fetch("https://openapi.programming-hero.com/api/levels/all")
+  .then((res)=> res.json())
     .then((data)=> disPlayvocabularies(data.data))
   };
-
+  
   function loadvocabularies() {
   }
-
+  
+  
   const loadvocabulariesdata = (id) => {
+    
     const url = `https://openapi.programming-hero.com/api/level/${id}`;
 
 console.log(url);
